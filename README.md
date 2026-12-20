@@ -87,4 +87,4 @@ sam deploy --guided          # region ap-south-1, stack name blanket-run
 Shelter requests so stock goes where it is needed most, smart matching of volunteers to nearby pickups, and SMS reminders for claimed bundles.
 
 ## Author
-Built by (your name).
+Built by Team Skystack.
