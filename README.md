@@ -2,8 +2,8 @@
 
 A phone-friendly web app that helps volunteers get donated blankets, jackets and sweaters from collection points to shelters this winter. Built solo for Winter Hacks 2026 (WeMakeDevs x AWS).
 
-- **Live demo:** https://YOUR-APP-ID.amplifyapp.com
-- **Demo video:** (add your YouTube link)
+- **Live demo:** https://blanket-run-clkvde.amplify.app
+- **Demo video:** (https://youtu.be/Wo80juZWLi4?si=B1THFkigPQkdyXZ7)
 
 ## The problem
 Winter donations pile up at collection points while shelters wait. When volunteers coordinate by chat, two people can turn up for the same bundle while others get missed. Blanket Run gives every bundle a single owner, and shows everyone what is still free.
