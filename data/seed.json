@@ -1,0 +1,8 @@
+{
+  "Bundles": [
+    { "PutRequest": { "Item": { "id": {"S":"b1"}, "itemType": {"S":"Blankets"}, "quantity": {"N":"25"}, "collectionPoint": {"S":"Anna Nagar Community Hall"}, "destinationShelter": {"S":"Sample Shelter A"}, "status": {"S":"Available"} } } },
+    { "PutRequest": { "Item": { "id": {"S":"b2"}, "itemType": {"S":"Jackets"}, "quantity": {"N":"12"}, "collectionPoint": {"S":"College NSS Office"}, "destinationShelter": {"S":"Sample Shelter B"}, "status": {"S":"Available"} } } },
+    { "PutRequest": { "Item": { "id": {"S":"b3"}, "itemType": {"S":"Blankets"}, "quantity": {"N":"40"}, "collectionPoint": {"S":"Temple Street Drop Point"}, "destinationShelter": {"S":"Sample Shelter A"}, "status": {"S":"Available"} } } },
+    { "PutRequest": { "Item": { "id": {"S":"b4"}, "itemType": {"S":"Sweaters"}, "quantity": {"N":"18"}, "collectionPoint": {"S":"Library Front Desk"}, "destinationShelter": {"S":"Sample Shelter C"}, "status": {"S":"Available"} } } }
+  ]
+}
